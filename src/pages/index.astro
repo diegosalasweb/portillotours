@@ -1,0 +1,194 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ProgramCard from "../components/ProgramCard.astro";
+import { getCollection } from "astro:content";
+
+const programas = (await getCollection("programas")).sort(
+  (a, b) => a.data.order - b.data.order
+);
+
+const faqs = [
+  {
+    q: "¿Portillo Tours & Travel tiene relación con el Hotel Portillo?",
+    a: "Sí, somos el transporte y operador de tours oficial del Centro de Ski Portillo. Contamos con conductores expertos en rutas de montaña para que tu viaje sea tan seguro y exclusivo como tu estadía en el hotel. También ofrecemos tours para conocer otros lugares increíbles cerca de Santiago.",
+  },
+  {
+    q: "¿Es necesario estar alojado en el Hotel Portillo para tomar un tour?",
+    a: "No es necesario. Aunque operamos los traslados de los huéspedes, también ofrecemos programas de medio día o día completo para visitantes que se encuentran en Santiago y desean conocer paisajes cerca de Santiago.",
+  },
+  {
+    q: "¿Tienen tours a otros lugares o solo van al Hotel Portillo?",
+    a: "¡Vamos a muchos lados! Algunos de nuestros destinos incluyen Viña del Mar, Valparaíso, Casablanca, Viña Matetic, Concha y Toro, la Cervecería La Montaña y el Barrio Italia, entre otros. Diseñamos programas que combinan varios puntos y actividades para aprovechar el día al máximo.",
+  },
+  {
+    q: "¿Desde dónde salen los tours y cuál es la duración del viaje?",
+    a: "Pasamos a buscarte directamente a tu lugar de alojamiento en Santiago en servicio privado. La duración del viaje depende del tour que elijas y de las condiciones de la ruta en ese momento.",
+  },
+  {
+    q: "¿Cómo contacto a Portillo Tours and Travel?",
+    a: "Puedes escribirnos directamente a daniela@skiportillo.com, seguirnos en nuestro Instagram @portillo.tours para no perderte nada, o visitarnos en nuestro stand en el lobby del Hotel Portillo. ¡Estaremos felices de ayudarte!",
+  },
+];
+---
+
+<Layout
+  title="Inicio"
+  description="Portillo Tours & Travel — Agencia oficial de tours y traslados del Hotel Portillo. Descubre Santiago, viñas, Valparaíso y la Cordillera de los Andes."
+>
+  <!-- ══════════════════════════════════
+       a) HERO
+  ══════════════════════════════════ -->
+  <section class="relative w-full overflow-hidden" style="height: clamp(420px, 60vh, 700px);">
+    <img
+      src="/images/hero-banner.png"
+      alt="Portillo Tours and Travel — Cordillera de los Andes"
+      class="w-full h-full object-cover object-center"
+    />
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-b from-navy/60 via-navy/40 to-navy/70 flex items-center justify-center">
+      <div class="text-center px-4 max-w-3xl">
+        <p class="text-accent font-semibold uppercase tracking-widest text-sm mb-3">
+          Operador oficial · Hotel Portillo · Chile
+        </p>
+        <h1 class="text-white font-bold leading-tight mb-6"
+            style="font-size: clamp(2rem, 5vw, 3.5rem);">
+          AGENCIA PORTILLO<br />TOURS AND TRAVEL
+        </h1>
+        <a href="/programas" class="btn-primary mr-3">VER PROGRAMAS</a>
+        <a href="/contacto" class="inline-block px-6 py-3 rounded border-2 border-white text-white font-bold uppercase text-sm tracking-wide hover:bg-white hover:text-navy transition-colors duration-200">
+          RESERVAR
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       b) EXPLORA CHILE
+  ══════════════════════════════════ -->
+  <section class="bg-bg-soft py-16">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+      <div class="flex items-center justify-center gap-4 mb-6">
+        <span class="w-1 h-12 bg-blue-gradient-start rounded-full block"></span>
+        <h2 class="section-title">Explora Chile con nosotros</h2>
+      </div>
+      <p class="text-text-body text-lg leading-relaxed">
+        Complemente su experiencia en Portillo explorando los alrededores. Si cuenta con días adicionales,
+        Portillo Tours &amp; Travel le ofrece diversas opciones para conocer los lugares más emblemáticos
+        de la región con la comodidad y confianza de nuestra agencia.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       c) TOURS GUIADOS (texto + imagen)
+  ══════════════════════════════════ -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Texto -->
+        <div>
+          <h2 class="section-title mb-6">Tours guiados</h2>
+          <div class="space-y-4 text-text-body leading-relaxed">
+            <p>
+              Desde exclusivas catas en los valles vitivinícolas y la autenticidad de las cervecerías artesanales,
+              hasta el encanto histórico de Valparaíso y la frescura de la brisa marina.
+            </p>
+            <p>
+              En Portillo Tours &amp; Travel, te invitamos a descubrir los contrastes de la zona central de Chile
+              a través de experiencias diseñadas a tu medida.
+            </p>
+            <p>
+              Combinamos cultura, confort y seguridad para que tu única prioridad sea disfrutar el paisaje;
+              nosotros transformamos cada trayecto en una parte memorable de tu viaje.
+            </p>
+          </div>
+          <a href="/programas" class="btn-primary mt-8 inline-block">VER TODOS LOS PROGRAMAS</a>
+        </div>
+        <!-- Imagen -->
+        <div class="rounded-xl overflow-hidden shadow-xl">
+          <img
+            src="/images/tours-guiados.png"
+            alt="Tours guiados Portillo"
+            class="w-full h-full object-cover"
+            style="max-height: 480px;"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       d) GRILLA DE PROGRAMAS
+  ══════════════════════════════════ -->
+  <section class="bg-bg-soft py-16" id="programas">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="section-title">Nuestros Programas</h2>
+        <p class="text-text-body mt-2">Elige la experiencia perfecta para tu visita a Chile</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {programas.map((p) => (
+          <ProgramCard
+            title={p.data.title}
+            slug={p.data.slug}
+            image={p.data.image}
+            summary={p.data.summary}
+            duration={p.data.duration}
+          />
+        ))}
+      </div>
+      <div class="text-center mt-10">
+        <a href="/programas" class="btn-primary">VER TODOS LOS PROGRAMAS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       e) BANNER CTA
+  ══════════════════════════════════ -->
+  <section
+    class="py-20 px-4"
+    style="background: linear-gradient(135deg, #1565C0 0%, #0A2A5C 100%);"
+  >
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-white font-bold text-3xl md:text-4xl mb-3">
+        ¿Listo para tu próxima excursión por Chile?
+      </h2>
+      <p class="text-white/80 text-lg mb-8">Reserva tu cupo</p>
+      <a href="/contacto" class="btn-primary text-base !px-8 !py-4">
+        RESERVAR AHORA
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       f) FAQ
+  ══════════════════════════════════ -->
+  <section class="py-16 bg-white" id="faq">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+      </div>
+      <div class="space-y-3">
+        {faqs.map((faq, i) => (
+          <details
+            class="group bg-bg-soft rounded-lg border border-transparent hover:border-accent/20 transition-colors"
+          >
+            <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none select-none">
+              <span class="font-semibold text-navy text-sm md:text-base pr-4">{faq.q}</span>
+              <span
+                class="shrink-0 w-7 h-7 rounded-full bg-accent text-navy font-bold text-lg flex items-center justify-center transition-transform duration-300 group-open:rotate-45"
+                aria-hidden="true"
+              >
+                +
+              </span>
+            </summary>
+            <div class="px-5 pb-5 text-text-body text-sm leading-relaxed">
+              {faq.a}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

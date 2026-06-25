@@ -1,0 +1,117 @@
+---
+const navLinks = [
+  { label: "Inicio", href: "/" },
+  { label: "Programas", href: "/programas" },
+  { label: "Sobre Nosotros", href: "/sobre-nosotros" },
+  { label: "Preguntas Frecuentes", href: "/#faq" },
+  { label: "Contacto", href: "/contacto" },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="bg-navy text-white sticky top-0 z-50 shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+
+      <!-- Logo + Brand name -->
+      <a href="/" class="flex items-center gap-3 shrink-0">
+        <img
+          src="/images/logo-portillo-tours.jpg"
+          alt="Portillo Tours & Travel"
+          class="h-12 w-auto object-contain"
+          onerror="this.style.display='none'"
+        />
+        <div class="leading-tight">
+          <span class="block text-sm font-bold uppercase tracking-widest text-accent">
+            PORTILLO
+          </span>
+          <span class="block text-xs font-medium uppercase tracking-wider text-white/80">
+            TOURS &amp; TRAVEL
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex items-center gap-1">
+        {navLinks.map((link) => (
+          <a
+            href={link.href}
+            class={`px-3 py-2 text-sm font-medium rounded transition-colors duration-150 ${
+              currentPath === link.href
+                ? "text-accent"
+                : "text-white/90 hover:text-accent"
+            }`}
+          >
+            {link.label}
+          </a>
+        ))}
+      </nav>
+
+      <!-- Language selector + CTA -->
+      <div class="hidden lg:flex items-center gap-4">
+        <!-- Language selector (visual only) -->
+        <div class="flex items-center gap-1 text-xs font-medium text-white/70">
+          <button class="hover:text-white transition-colors px-1 py-0.5 rounded border border-white/20 hover:border-white/50">ES</button>
+          <span class="text-white/30">|</span>
+          <button class="hover:text-white transition-colors px-1 py-0.5">EN</button>
+        </div>
+        <a href="/contacto" class="btn-primary text-xs !py-2 !px-5">
+          RESERVAR
+        </a>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button
+        id="menu-toggle"
+        class="lg:hidden p-2 rounded text-white hover:text-accent transition-colors"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <svg id="icon-menu" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav id="mobile-menu" class="hidden lg:hidden pb-4 border-t border-white/10 mt-1 pt-3">
+      <div class="flex flex-col gap-1">
+        {navLinks.map((link) => (
+          <a
+            href={link.href}
+            class="px-3 py-2 text-sm font-medium text-white/90 hover:text-accent transition-colors rounded"
+          >
+            {link.label}
+          </a>
+        ))}
+        <div class="flex items-center gap-3 mt-3 px-3">
+          <div class="flex items-center gap-1 text-xs font-medium text-white/70">
+            <button class="hover:text-white transition-colors px-1 py-0.5 rounded border border-white/20">ES</button>
+            <span class="text-white/30">|</span>
+            <button class="hover:text-white transition-colors px-1 py-0.5">EN</button>
+          </div>
+          <a href="/contacto" class="btn-primary-sm">RESERVAR</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+  const iconMenu = document.getElementById("icon-menu");
+  const iconClose = document.getElementById("icon-close");
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = !menu?.classList.contains("hidden");
+    menu?.classList.toggle("hidden", isOpen);
+    iconMenu?.classList.toggle("hidden", !isOpen);
+    iconClose?.classList.toggle("hidden", isOpen);
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+  });
+</script>

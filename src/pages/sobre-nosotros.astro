@@ -1,0 +1,132 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Sobre Nosotros"
+  description="Portillo Tours & Travel es el operador oficial de tours y traslados del Centro de Ski Portillo en Chile. Conoce nuestra historia y equipo."
+>
+  <!-- Header -->
+  <section
+    class="py-20 text-white"
+    style="background: linear-gradient(135deg, #1565C0 0%, #0A2A5C 100%);"
+  >
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+      <h1 class="text-white font-bold text-4xl mb-4">Sobre Nosotros</h1>
+      <p class="text-white/80 text-lg">
+        El operador oficial de tours y traslados del Centro de Ski Portillo
+      </p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-16 bg-bg-soft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+        <!-- Main text -->
+        <article class="lg:col-span-2 bg-white rounded-xl shadow-sm p-8 space-y-6">
+          <div class="flex items-center gap-4 mb-2">
+            <span class="w-1 h-12 bg-blue-gradient-start rounded-full block shrink-0"></span>
+            <h2 class="text-2xl font-bold text-navy">Quiénes somos</h2>
+          </div>
+
+          <p class="text-text-body leading-relaxed">
+            <strong class="text-navy">Portillo Tours &amp; Travel</strong> es el operador oficial de tours y traslados del
+            Centro de Ski Portillo. Contamos con conductores expertos en rutas de montaña, pensados para que tu viaje
+            sea tan seguro y memorable como tu estadía en el hotel.
+          </p>
+
+          <p class="text-text-body leading-relaxed">
+            Además de los traslados de huéspedes, diseñamos programas de medio día y día completo para quienes visitan
+            Santiago y quieren descubrir los paisajes, viñas y ciudades costeras de la zona central de Chile — sin
+            necesidad de alojarse en el hotel.
+          </p>
+
+          <p class="text-text-body leading-relaxed">
+            Combinamos cultura, confort y seguridad para que tu única prioridad sea disfrutar el paisaje.
+          </p>
+
+          <hr class="border-bg-soft" />
+
+          <div>
+            <h3 class="text-xl font-bold text-navy mb-4">Nuestra propuesta de valor</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              {[
+                {
+                  icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>`,
+                  title: "Seguridad",
+                  desc: "Conductores certificados y experiencia comprobada en rutas de montaña y ruta costera.",
+                },
+                {
+                  icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>`,
+                  title: "Exclusividad",
+                  desc: "Servicio privado puerta a puerta. Sin buses compartidos ni horarios rígidos.",
+                },
+                {
+                  icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/>`,
+                  title: "Cultura",
+                  desc: "Guías apasionados que te cuentan la historia, geografía y gastronomía de cada destino.",
+                },
+              ].map((item) => (
+                <div class="text-center">
+                  <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center mx-auto mb-3">
+                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" set:html={item.icon} />
+                  </div>
+                  <h4 class="font-bold text-navy mb-1">{item.title}</h4>
+                  <p class="text-text-body text-sm leading-relaxed">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="space-y-6">
+          <div class="bg-white rounded-xl shadow-sm p-6">
+            <h3 class="font-bold text-navy text-sm uppercase tracking-wider mb-4">Datos Clave</h3>
+            <ul class="space-y-4 text-sm text-text-body">
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                Operador oficial del Hotel Portillo
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                Conductores expertos en rutas de montaña
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                Servicio privado puerta a puerta desde Santiago
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                9 programas disponibles: viñas, costa, ciudad y montaña
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+                Open para visitantes externos (sin hospedaje en el hotel)
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-navy rounded-xl p-6 text-center">
+            <p class="text-white/80 text-sm mb-4">¿Listo para conocer Chile con nosotros?</p>
+            <a href="/contacto" class="btn-primary w-full block text-center !py-3">
+              RESERVAR AHORA
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</Layout>

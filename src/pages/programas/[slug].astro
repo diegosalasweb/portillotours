@@ -1,0 +1,122 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+  const programas = await getCollection("programas");
+  return programas.map((p) => ({
+    params: { slug: p.data.slug },
+    props: { programa: p },
+  }));
+}
+
+const { programa } = Astro.props;
+const { Content } = await render(programa);
+const { title, image, summary, duration, includes } = programa.data;
+---
+
+<Layout
+  title={title}
+  description={summary}
+  ogImage={image}
+>
+  <!-- Hero pequeño con imagen -->
+  <section class="relative overflow-hidden" style="height: clamp(260px, 40vh, 420px);">
+    <img
+      src={image}
+      alt={title}
+      class="w-full h-full object-cover object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/40 to-transparent flex items-end">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 w-full">
+        <!-- Breadcrumb -->
+        <nav class="text-sm text-white/70 mb-3" aria-label="Breadcrumb">
+          <a href="/" class="hover:text-accent transition-colors">Inicio</a>
+          <span class="mx-2">/</span>
+          <a href="/programas" class="hover:text-accent transition-colors">Programas</a>
+          <span class="mx-2">/</span>
+          <span class="text-white">{title}</span>
+        </nav>
+        <h1 class="text-white font-bold leading-tight" style="font-size: clamp(1.5rem, 4vw, 2.5rem);">
+          {title}
+        </h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content + Sidebar -->
+  <section class="py-12 bg-bg-soft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+        <!-- Main content -->
+        <article class="lg:col-span-2 bg-white rounded-xl shadow-sm p-8">
+          <!-- Summary lead -->
+          <p class="text-link-blue font-semibold text-lg leading-relaxed mb-6 pb-6 border-b border-bg-soft">
+            {summary}
+          </p>
+          <!-- Markdown body -->
+          <div class="prose prose-slate max-w-none
+            prose-headings:text-navy prose-headings:font-bold
+            prose-h2:text-xl prose-h2:mt-8 prose-h2:mb-3
+            prose-h3:text-lg prose-h3:mt-6 prose-h3:mb-2
+            prose-p:text-text-body prose-p:leading-relaxed
+            prose-li:text-text-body prose-li:leading-relaxed
+            prose-strong:text-navy prose-a:text-link-blue">
+            <Content />
+          </div>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="space-y-6">
+          <!-- Duration -->
+          <div class="bg-white rounded-xl shadow-sm p-6">
+            <h3 class="font-bold text-navy text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
+              <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              Duración
+            </h3>
+            <p class="text-text-body text-sm">{duration}</p>
+          </div>
+
+          <!-- Includes -->
+          <div class="bg-white rounded-xl shadow-sm p-6">
+            <h3 class="font-bold text-navy text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+              <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              Qué incluye
+            </h3>
+            <ul class="space-y-2">
+              {includes.map((item) => (
+                <li class="flex items-start gap-2 text-sm text-text-body">
+                  <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                  </svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <!-- CTA -->
+          <div class="bg-navy rounded-xl p-6 text-center">
+            <p class="text-white/80 text-sm mb-4">¿Te interesa este programa?</p>
+            <a href="/contacto" class="btn-primary w-full text-center block !py-3">
+              RESERVAR ESTE TOUR
+            </a>
+          </div>
+
+          <!-- Back link -->
+          <a href="/programas" class="flex items-center gap-2 text-sm text-link-blue hover:text-navy transition-colors font-medium">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+            </svg>
+            Ver todos los programas
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+</Layout>

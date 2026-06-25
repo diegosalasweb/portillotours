@@ -1,0 +1,51 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ProgramCard from "../../components/ProgramCard.astro";
+import { getCollection } from "astro:content";
+
+const programas = (await getCollection("programas")).sort(
+  (a, b) => a.data.order - b.data.order
+);
+---
+
+<Layout
+  title="Programas"
+  description="Descubre todos los tours y programas de Portillo Tours & Travel: viñas, Valparaíso, city tours, montaña y más desde Santiago de Chile."
+>
+  <!-- Page header -->
+  <section
+    class="py-16 text-white"
+    style="background: linear-gradient(135deg, #1565C0 0%, #0A2A5C 100%);"
+  >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-white font-bold text-4xl mb-3">Nuestros Programas</h1>
+      <p class="text-white/80 text-lg max-w-xl mx-auto">
+        Experiencias diseñadas a tu medida para descubrir lo mejor de Chile
+      </p>
+    </div>
+  </section>
+
+  <!-- Grid -->
+  <section class="py-16 bg-bg-soft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {programas.map((p) => (
+          <ProgramCard
+            title={p.data.title}
+            slug={p.data.slug}
+            image={p.data.image}
+            summary={p.data.summary}
+            duration={p.data.duration}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA bottom -->
+  <section class="py-12 bg-white text-center">
+    <h2 class="section-title mb-3">¿No encuentras lo que buscas?</h2>
+    <p class="text-text-body mb-6">Contáctanos y diseñamos un programa personalizado para ti.</p>
+    <a href="/contacto" class="btn-primary">CONTÁCTANOS</a>
+  </section>
+</Layout>

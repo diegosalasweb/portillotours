@@ -1,0 +1,52 @@
+---
+interface Props {
+  title: string;
+  slug: string;
+  image: string;
+  summary: string;
+  duration: string;
+}
+
+const { title, slug, image, summary, duration } = Astro.props;
+---
+
+<article class="card-tour group">
+  <!-- Image 4:3 -->
+  <a href={`/programas/${slug}`} class="block overflow-hidden aspect-[4/3]">
+    <img
+      src={image}
+      alt={title}
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+      loading="lazy"
+    />
+  </a>
+
+  <!-- Content -->
+  <div class="p-5 flex flex-col flex-1">
+    <h3 class="text-link-blue font-semibold text-lg leading-snug mb-2">
+      <a href={`/programas/${slug}`} class="hover:text-navy transition-colors">
+        {title}
+      </a>
+    </h3>
+
+    <p class="text-text-body text-sm leading-relaxed flex-1 mb-4">
+      {summary}
+    </p>
+
+    <div class="flex items-center justify-between mt-auto">
+      <span class="text-xs text-text-body/70 flex items-center gap-1">
+        <svg class="w-3.5 h-3.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        {duration}
+      </span>
+      <a
+        href={`/programas/${slug}`}
+        class="text-accent font-bold text-xs uppercase tracking-wide hover:text-accent-hover transition-colors flex items-center gap-1"
+      >
+        MÁS INFO
+        <span class="text-base leading-none">+</span>
+      </a>
+    </div>
+  </div>
+</article>
