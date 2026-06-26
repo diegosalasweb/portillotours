@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 
 const { programa } = Astro.props;
 const { Content } = await render(programa);
-const { title, image, summary, duration, includes } = programa.data;
+const { title, image, summary, duration, includes, supportImage } = programa.data;
 ---
 
 <Layout
@@ -55,6 +55,15 @@ const { title, image, summary, duration, includes } = programa.data;
           <p class="text-link-blue font-semibold text-lg leading-relaxed mb-6 pb-6 border-b border-bg-soft">
             {summary}
           </p>
+          <!-- Support image (float right on desktop) -->
+          {supportImage && (
+            <img
+              src={supportImage}
+              alt={`${title} — imagen de apoyo`}
+              class="float-right ml-6 mb-4 rounded-lg shadow-md w-full sm:w-64 md:w-72 object-cover"
+              loading="lazy"
+            />
+          )}
           <!-- Markdown body -->
           <div class="prose prose-slate max-w-none
             prose-headings:text-navy prose-headings:font-bold
@@ -65,6 +74,7 @@ const { title, image, summary, duration, includes } = programa.data;
             prose-strong:text-navy prose-a:text-link-blue">
             <Content />
           </div>
+          <div class="clear-both"></div>
         </article>
 
         <!-- Sidebar -->

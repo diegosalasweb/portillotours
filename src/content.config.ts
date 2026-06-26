@@ -11,6 +11,7 @@ const programas = defineCollection({
     duration: z.string(),
     includes: z.array(z.string()),
     order: z.number(),
+    supportImage: z.string().optional(),
   }),
 });
 

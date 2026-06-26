@@ -2,6 +2,7 @@
 title: "Santiago City Tour"
 slug: "santiago-city-tour"
 image: "/images/programas/santiago-city-tour.png"
+supportImage: "/images/programas/apoyo/santiago-city-tour-apoyo.png"
 summary: "¡Sumérgete en la historia de Santiago de Chile! Descubre los orígenes mientras recorres la Plaza de Armas y La Moneda, y maravíllate con la modernidad del Parque Bicentenario."
 duration: "Medio día (aprox. 4 horas)"
 includes:
@@ -13,42 +14,10 @@ includes:
 order: 9
 ---
 
-## Santiago: cuatro siglos de historia en un solo recorrido
+Acompáñanos en este tour de medio día diseñado para descubrir los orígenes y la evolución de la capital chilena. Comenzaremos explorando el corazón del centro histórico y sus lugares más emblemáticos, incluyendo la Plaza de Armas, la Catedral Metropolitana, Correos de Chile y la Municipalidad.
 
-La capital de Chile es una ciudad de contrastes: barrios coloniales conviven con arquitectura contemporánea de primer nivel, y parques modernos se mezclan con plazas históricas llenas de vida. Este city tour condensa lo mejor de Santiago en un recorrido ágil y bien guiado.
+También visitaremos el imponente Palacio de La Moneda (Casa de Gobierno) antes de adentrarnos en los barrios tradicionales que guardan los secretos de la ciudad.
 
-### Plaza de Armas: el corazón histórico
+Para cerrar, cruzaremos hacia un Santiago más moderno con una visita al Parque Bicentenario de Vitacura, reconocido como uno de los parques urbanos más vanguardistas y atractivos de Sudamérica.
 
-El punto de partida obligado de cualquier visita a Santiago. Fundada en 1541 por Pedro de Valdivia, la **Plaza de Armas** es el kilómetro cero de la ciudad:
-
-- **Catedral Metropolitana**: construcción neoclásica del siglo XVIII, imponente y elegante
-- **Correo Central**: antigua edificación colonial convertida en centro postal
-- **Edificio de la Real Audiencia**: hoy Museo Histórico Nacional
-- El ambiente cotidiano de la plaza: vendedores, ajedrecistas y turistas de todo el mundo
-
-### Palacio de La Moneda
-
-Continuamos hacia el **Palacio de La Moneda**, la sede del gobierno de Chile:
-
-- Fachada neoclásica diseñada por el arquitecto italiano Joaquín Toesca a fines del siglo XVIII
-- Plaza de la Ciudadanía y el monumento al expresidente Salvador Allende
-- Historia del edificio y su rol en los momentos más trascendentes del país
-
-### Barrio Italia y Lastarria
-
-Un vistazo a la Santiago contemporánea y bohemia:
-
-- Galerías de arte, cafés de especialidad y diseño local
-- Arquitectura republicana del siglo XX restaurada y vivida
-
-### Parque Bicentenario, Vitacura
-
-Cerramos en uno de los pulmones verdes más bellos de la ciudad:
-
-- Lagos artificiales con flamencos rosados
-- Áreas deportivas, cafeterías y familias en el parque
-- Vista hacia la Cordillera de los Andes en días despejados
-
----
-
-*Este programa es ideal como introducción a Santiago antes o después de actividades en el Hotel Portillo.*
+¡Un recorrido perfecto que une pasado, presente y modernidad en solo unas horas!

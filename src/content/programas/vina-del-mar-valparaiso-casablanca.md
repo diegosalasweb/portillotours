@@ -2,6 +2,7 @@
 title: "Viña del Mar, Valparaíso y Casablanca"
 slug: "vina-del-mar-valparaiso-casablanca"
 image: "/images/programas/vina-del-mar-valparaiso-casablanca.png"
+supportImage: "/images/programas/apoyo/vina-del-mar-valparaiso-casablanca-apoyo.png"
 summary: "Sumérgete en Casablanca, Valparaíso y Viña del Mar para un recorrido que une vinos de clima frío, cultura y la costa del Océano Pacífico."
 duration: "Día completo (aprox. 10 horas)"
 includes:
@@ -13,34 +14,8 @@ includes:
 order: 5
 ---
 
-## Tres destinos, un solo día extraordinario
+A través de este itinerario es posible conocer tres grandes paisajes de la zona central. Recorrerás el Valle de Casablanca, territorio reconocido por sus vinos de clima frío como el Sauvignon Blanc, Chardonnay, Pinot Noir y Syrah.
 
-Este es el programa más completo de Portillo Tours & Travel para quienes quieren maximizar su tiempo entre Santiago y el Pacífico. En un solo día, combina la sofisticación enológica del Valle de Casablanca con la cultura de Valparaíso y la elegancia de Viña del Mar.
+Además, podrás vivir la riqueza cultural de Valparaíso, donde la arquitectura de sus cerros coloridos y su historia del puerto ofrecen un carácter único frente al océano Pacífico.
 
-### Valle de Casablanca: vinos de clima frío
-
-Comenzamos el día deteniéndonos en el **Valle de Casablanca**, uno de los valles más reconocidos internacionalmente por la producción de blancos y pinots noirs de clima frío:
-
-- Visita a una viña boutique del valle
-- Degustación de Sauvignon Blanc, Chardonnay y/o Pinot Noir característicos del valle
-- Recorrido por los viñedos con vista a las laderas del litoral
-
-### Valparaíso: patrimonio y color
-
-Continuamos hacia el puerto histórico y bohemio:
-
-- Cerros Alegre y Concepción: murales, arquitectura y miradores
-- Ascensores históricos declarados patrimonio
-- Recorrido a pie por pasajes y callejones llenos de vida
-
-### Viña del Mar: brisa, jardines y mariscos
-
-Cerramos el día en la Ciudad Jardín:
-
-- Paseo por el borde costero
-- Reloj de flores y Quinta Vergara
-- Almuerzo o cena con productos del mar frescos
-
----
-
-*Este programa requiere buena condición física para el recorrido a pie en Valparaíso.*
+Asimismo, Viña del Mar aporta el estilo de una ciudad costera contemporánea, con sus balnearios y paseos diseñados para el relajo. Es una combinación pensada para descubrir la región a través de sus paisajes, su historia y sus sabores locales.

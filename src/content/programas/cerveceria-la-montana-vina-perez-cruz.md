@@ -2,6 +2,7 @@
 title: "Cervecería la Montaña y Viña Pérez Cruz"
 slug: "cerveceria-la-montana-vina-perez-cruz"
 image: "/images/programas/cerveceria-la-montana-vina-perez-cruz.jpg"
+supportImage: "/images/programas/apoyo/cerveceria-la-montana-vina-perez-cruz-apoyo.png"
 summary: "Descubra la cerveza artesanal y sus procesos a los pies de la Cordillera, y déjese cautivar por la excelencia de los vinos de clima mediterráneo en la Viña Pérez Cruz."
 duration: "Día completo (aprox. 8 horas)"
 includes:
@@ -13,28 +14,10 @@ includes:
 order: 1
 ---
 
-## Una experiencia única entre montañas y viñedos
+Te invitamos a vivir un día de sabores y aromas a los pies de la Cordillera de los Andes, donde la arquitectura de vanguardia y la naturaleza se encuentran.
 
-Este programa combina dos de las propuestas más originales de la zona central de Chile: la artesanía cervecera a los pies de la Cordillera de los Andes y la elegancia vitivinícola del Valle de Maipo.
+Podrás disfrutar de la elegancia de los vinos mediterráneos de Pérez Cruz y perderte en la tranquilidad de los bosques nativos del Santuario El Ajial.
 
-### Cervecería la Montaña
+El recorrido se completa con la degustación de los sabores auténticos de la cerveza artesanal en La Montaña acompañado con un almuerzo en un entorno natural protegido.
 
-Situada en un entorno andino de impresionante belleza, **Cervecería la Montaña** es pionera en la elaboración de cerveza artesanal de alta gama en Chile. Durante la visita guiada, descubrirá:
-
-- Los procesos de elaboración de la cerveza, desde la selección de insumos hasta el embotellado
-- Las diferentes variedades disponibles en temporada
-- Una degustación comentada de sus productos más destacados
-- El entorno natural de la precordillera, perfecto para fotografías
-
-### Viña Pérez Cruz
-
-Continuamos hacia **Viña Pérez Cruz**, reconocida por sus vinos de autor elaborados con uvas cultivadas en un microclima mediterráneo excepcional. El tour incluye:
-
-- Recorrido por los viñedos y bodegas de última generación
-- Explicación del proceso de vinificación y las características del terroir
-- Degustación guiada de vinos seleccionados, incluyendo su icónico Cot Limited Edition
-- Paisajes cordilleranos que enmarcan una experiencia visual y sensorial inigualable
-
----
-
-*El contenido detallado de este programa puede ajustarse según temporada y disponibilidad. Consulte con nuestro equipo para personalizar la experiencia.*
+Es la combinación ideal entre sabores, el aire puro de montaña y el relajo que el valle central de Chile puede ofrecer.
